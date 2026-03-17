@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ceph-test-pod
+spec:
+  containers:
+  - name: web-server
+    image: nginx
+    volumeMounts:
+    - name: mypvc
+      mountPath: /var/www/html
+  volumes:
+  - name: mypvc
+    persistentVolumeClaim:
+      claimName: ceph-pvc
