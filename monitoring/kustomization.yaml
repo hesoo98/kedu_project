@@ -8,3 +8,4 @@ resources:
   - prometheus-deploy.yaml
   - node-exporter.yaml
   - grafana.yaml
+  - alertmanager-deploy.yaml
